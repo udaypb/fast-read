@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ReadFast - one word at a time">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0e14"/><stop offset="1" stop-color="#221d2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.48" r="0.5">
+      <stop offset="0" stop-color="#e9cf9b" stop-opacity="0.22"/><stop offset="1" stop-color="#e9cf9b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity="0.07"/></pattern>
+    <style>.w{font:600 64px Georgia,'Iowan Old Style',Palatino,serif;fill:#f4ede0} .t{font:600 15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:4px;fill:#e9cf9b} .s{font:400 18px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#b9b2c6}</style>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#dots)"/>
+  <ellipse cx="600" cy="150" rx="420" ry="150" fill="url(#glow)"/>
+  <text x="600" y="58" text-anchor="middle" class="t">⚡ READFAST.LIVE</text>
+  <!-- guide bars -->
+  <line x1="390" y1="92" x2="810" y2="92" stroke="#e9cf9b" stroke-opacity="0.55" stroke-width="2"/>
+  <line x1="390" y1="200" x2="810" y2="200" stroke="#e9cf9b" stroke-opacity="0.55" stroke-width="2"/>
+  <line x1="600" y1="92" x2="600" y2="106" stroke="#e9cf9b" stroke-width="3"/>
+  <line x1="600" y1="186" x2="600" y2="200" stroke="#e9cf9b" stroke-width="3"/>
+    <text x="600" y="168" text-anchor="middle" class="w" opacity="0">Re<tspan fill="#ff5a6e">a</tspan>d
+      <animate attributeName="opacity" values="1;0;0;0;0;0" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" dur="3.0s" calcMode="discrete" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="168" text-anchor="middle" class="w" opacity="0">f<tspan fill="#ff5a6e">a</tspan>ster
+      <animate attributeName="opacity" values="0;1;0;0;0;0" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" dur="3.0s" calcMode="discrete" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="168" text-anchor="middle" class="w" opacity="0">wi<tspan fill="#ff5a6e">t</tspan>h
+      <animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" dur="3.0s" calcMode="discrete" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="168" text-anchor="middle" class="w" opacity="0">f<tspan fill="#ff5a6e">o</tspan>cus
+      <animate attributeName="opacity" values="0;0;0;1;0;0" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" dur="3.0s" calcMode="discrete" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="168" text-anchor="middle" class="w" opacity="0">Read<tspan fill="#ff5a6e">F</tspan>ast
+      <animate attributeName="opacity" values="0;0;0;0;1;0" keyTimes="0.000;0.200;0.400;0.600;0.800;1.000" dur="3.0s" calcMode="discrete" repeatCount="indefinite"/>
+    </text>
+  <text x="600" y="262" text-anchor="middle" class="s">A free, distraction‑free speed reader · one word at a time · 250+ WPM</text>
+</svg>
