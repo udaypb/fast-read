@@ -71,3 +71,12 @@ assets/backgrounds/*.mp4
 assets/backgrounds/*.webm
 assets/backgrounds/*.mov
 assets/backgrounds/*.m4v
+
+####################################
+# Python / TTS server
+####################################
+__pycache__/
+*.pyc
+server/tts-server/generated_audio/
+server/tts-server/pretrained_models/
+server/tts-server/vendor/

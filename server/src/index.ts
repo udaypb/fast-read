@@ -12,7 +12,10 @@ import { extractTextFromPdf, normalizeText } from './services/text.js';
 loadLocalEnv();
 
 const app = express();
-const upload = multer({ storage: multer.memoryStorage() });
+const upload = multer({
+  storage: multer.memoryStorage(),
+  limits: { fileSize: 25 * 1024 * 1024, files: 1 },
+});
 
 app.use(cors());
 app.use(express.json({ limit: '10mb' }));
